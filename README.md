@@ -1,59 +1,30 @@
-# Hi 👋, I'm Cristian Castro Aliaga
+# CCA Soluciones Web
 
-**Software Engineer | Full-Stack Developer | AI & Automation**
+Soy [Cristian Castro Aliaga](https://ccasolucionesweb.com/cristian-castro-aliaga). Desarrollo software para empresas en Perú. Ayudo a equipos que quieren dejar de registrar la misma información en varios lugares, integrar sus sistemas o actualizar una aplicación que ya usan.
 
-I build web platforms, automation tools, and AI-powered applications, with a focus on local, privacy-friendly AI that can work without relying entirely on cloud services.
+**[Cuéntame qué necesitas por WhatsApp](https://wa.me/51900793418?text=Hola%20Cristian%2C%20vengo%20de%20GitHub%20y%20quiero%20consultar%20sobre%20un%20sistema.)** · [Ver servicios](https://ccasolucionesweb.com/servicios?utm_source=github&utm_medium=social&utm_campaign=perfil)
 
-![AI](https://img.shields.io/badge/AI-334155?style=flat) ![Automation](https://img.shields.io/badge/Automation-334155?style=flat) ![Open Source](https://img.shields.io/badge/Open%20Source-334155?style=flat) ![Local AI](https://img.shields.io/badge/Local%20AI-334155?style=flat)
+## ¿Qué necesitas resolver?
 
-## 👨‍💻 About Me
-
-- I develop web systems, institutional platforms, productivity tools, and process automation.
-- I build AI applications that run locally, including offline workflows when needed.
-- I'm exploring local LLMs, `llama.cpp`, Ollama, RAG, AI agents, and automation.
-
-## 🚀 Featured Projects
-
-### [CCA Message AI](https://github.com/TexvnOnline/cca-message-ai)
-
-A free, open-source Chrome extension that improves and corrects WhatsApp Web messages using local AI. It connects to a local `llama.cpp` server running a lightweight Qwen model, so text processing does not require a paid API or cloud service.
-
-**Highlights:** Local processing · No paid API · Privacy-friendly · Open source  
-**Built with:** JavaScript · Chrome Extension · `llama.cpp` · Qwen · Local AI
-
-### [Apuntes con IA Local](https://github.com/TexvnOnline/apuntes-con-ia-local)
-
-A Windows desktop note-taking app with AI-powered Spanish spelling and grammar correction. It processes notes locally through `llama.cpp`, without sending their contents to a cloud service.
-
-**Highlights:** Local processing · Spanish text correction · No cloud dependency · Open source  
-**Built with:** Python · `llama.cpp` · Local LLM · Desktop · Local AI
-
-## 🛠️ Tech Stack
-
-| Area | Technologies |
+| Si tu empresa necesita… | Puedo ayudarte con… |
 | --- | --- |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript icon" width="18" height="18"> Languages | JavaScript · TypeScript · Python · PHP · SQL |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React icon" width="18" height="18"> Frontend | React · Vite · Tailwind CSS · HTML5 · CSS3 |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel icon" width="18" height="18"> Backend | Laravel · REST APIs |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL icon" width="18" height="18"> Databases | PostgreSQL · MySQL |
-| Artificial Intelligence | Local LLMs · `llama.cpp` · Ollama · RAG · Embeddings |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker icon" width="18" height="18"> Infrastructure / DevOps | Linux · Docker · Nginx · Apache · Git · GitHub |
+| Organizar ventas, pedidos o inventario | [Desarrollo de software a medida](https://ccasolucionesweb.com/servicios/desarrollo-de-software) |
+| Evitar la carga repetida de datos | [Automatización de procesos](https://ccasolucionesweb.com/servicios/automatizacion-de-procesos) |
+| Mejorar una aplicación existente | [Actualización de sistemas](https://ccasolucionesweb.com/servicios/actualizacion-de-sistemas) |
+| Publicar una aplicación y configurar el servidor | [Servidores y despliegue](https://ccasolucionesweb.com/servicios/servidores-y-despliegue) |
+| Resolver fallos de funcionamiento | [Soporte técnico](https://ccasolucionesweb.com/servicios/soporte-tecnico) |
+| Revisar accesos y proteger la información | [Seguridad de aplicaciones](https://ccasolucionesweb.com/servicios/seguridad-de-aplicaciones) |
 
-## 🧠 Currently Exploring
+## Mesario para restaurantes y pollerías
 
-Local Artificial Intelligence · AI Agents · RAG architectures · Process Automation · Offline AI · Educational Technology · Open Source AI
+¿Buscas un sistema con facturación electrónica en Perú? [Conoce Mesario](https://ccasolucionesweb.com/sistemas?utm_source=github&utm_medium=social&utm_campaign=mesario) o [solicita una demostración por WhatsApp](https://wa.me/51900793418?text=Hola%20Cristian%2C%20vi%20Mesario%20en%20GitHub%20y%20me%20interesa%20una%20demostraci%C3%B3n.).
 
-I'm especially interested in AI systems that run locally and depend less on cloud infrastructure.
+## Cómo trabajo
 
-## 📊 GitHub Activity
+Primero revisamos cómo funciona tu negocio y qué tarea te quita más tiempo. Después definimos el alcance, las integraciones y los criterios para comprobar que la solución funciona.
 
-See my [GitHub profile](https://github.com/TexvnOnline) for current repositories and contribution activity.
+Trabajo con Laravel, PHP, JavaScript, Python, PostgreSQL, MySQL, Linux y Docker. También desarrollo herramientas de inteligencia artificial que procesan información de forma local.
 
-## 🌐 Connect with Me
+## Contacto y redes
 
-- **Website:** [ccasolucionesweb.com](https://ccasolucionesweb.com/)
-- **GitHub:** [TexvnOnline](https://github.com/TexvnOnline)
-
-<!-- Add LinkedIn URL here -->
-<!-- Add ORCID URL here -->
-<!-- Add YouTube URL here -->
+[WhatsApp · +51 900 793 418](https://wa.me/51900793418) · [Sitio web](https://ccasolucionesweb.com/) · [Facebook](https://www.facebook.com/profile.php?id=61598181862920) · [Instagram](https://www.instagram.com/ccasolucionesweb/) · [YouTube](https://www.youtube.com/@ccasolucionesweb) · [TikTok](https://www.tiktok.com/@ccasolucionesweb) · [Telegram](https://t.me/CCASolucionesWeb)
