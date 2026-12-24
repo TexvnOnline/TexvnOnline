@@ -27,4 +27,4 @@ Trabajo con Laravel, PHP, JavaScript, Python, PostgreSQL, MySQL, Linux y Docker.
 
 ## Contacto y redes
 
-[WhatsApp · +51 900 793 418](https://wa.me/51900793418) · [Sitio web](https://ccasolucionesweb.com/) · [Facebook](https://www.facebook.com/profile.php?id=61598181862920) · [Instagram](https://www.instagram.com/ccasolucionesweb/) · [YouTube](https://www.youtube.com/@ccasolucionesweb) · [TikTok](https://www.tiktok.com/@ccasolucionesweb) · [Telegram](https://t.me/CCASolucionesWeb)
+[WhatsApp · +51 900 793 418](https://wa.me/51900793418) · [Sitio web](https://ccasolucionesweb.com/) · [Facebook](https://www.facebook.com/profile.php?id=61598181862920) · [Instagram](https://www.instagram.com/ccasolucionesweb/) · [YouTube](https://www.youtube.com/@ccasolucionesweb) · [TikTok](https://www.tiktok.com/@ccasolucionesweb) · [Telegram](https://t.me/CCASolucionesWeb) · [LinkedIn](https://www.linkedin.com/in/cristian-castro-aliaga-508a27174/) · [Todas mis redes](https://ccasolucionesweb.com/enlaces)
